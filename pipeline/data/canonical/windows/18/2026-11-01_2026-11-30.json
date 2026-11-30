@@ -42,5 +42,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2112223",
     "subject": "Subministro radiadores para a EGAP",
     "vendor_name": "BRINCO SOLUCIONES INTEGRALES SL"
+  },
+  {
+    "amount_eur": 400.0,
+    "duration": "1 mes",
+    "organism_id": 18,
+    "publication_date": "2026-11-20",
+    "record_id": "18:2120641",
+    "source_id": 2120641,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120641",
+    "subject": "ACTIVIDADES RELACIONADAS CO DÍA DAS LETRAS GALEGAS 2026 - XU",
+    "vendor_name": "OSCAR JAVIER CASTRO MARTINEZ"
+  },
+  {
+    "amount_eur": 200.0,
+    "duration": "1 mes",
+    "organism_id": 18,
+    "publication_date": "2026-11-20",
+    "record_id": "18:2120644",
+    "source_id": 2120644,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120644",
+    "subject": "ACTIVIDADES RELACIONADAS CO DÍA DAS LETRAS GALEGAS 2026 - XU",
+    "vendor_name": "BLANCA ANA ROIG RECHOU"
+  },
+  {
+    "amount_eur": 400.0,
+    "duration": "1 mes",
+    "organism_id": 18,
+    "publication_date": "2026-11-20",
+    "record_id": "18:2120660",
+    "source_id": 2120660,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120660",
+    "subject": "ACTIVIDADES RELACIONADAS CO DÍA DAS LETRAS GALEGAS 2026 - XU",
+    "vendor_name": "NURIA DIEGUEZ GARCIA"
+  },
+  {
+    "amount_eur": 860.14,
+    "duration": "1 mes",
+    "organism_id": 18,
+    "publication_date": "2026-11-27",
+    "record_id": "18:2124378",
+    "source_id": 2124378,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124378",
+    "subject": "Material de oficina noviembre.",
+    "vendor_name": "BRINCO SOLUCIONES INTEGRALES SL"
   }
 ]

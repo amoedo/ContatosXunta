@@ -97,5 +97,60 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2109488",
     "subject": "subministración de astilla para puesta en marcha edificio bi",
     "vendor_name": "VEOLIA BIOMASA ESPAÑA SL"
+  },
+  {
+    "amount_eur": 3049.2,
+    "duration": "1 mes",
+    "organism_id": 37,
+    "publication_date": "2026-11-18",
+    "record_id": "37:2117085",
+    "source_id": 2117085,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117085",
+    "subject": "Servizo para migrar a web do CIS T&D ao portal do Inega",
+    "vendor_name": "DIMENSIONA CONSULTORIA TEXNOLOXIC,S.L."
+  },
+  {
+    "amount_eur": 3025.0,
+    "duration": "1 mes",
+    "organism_id": 37,
+    "publication_date": "2026-11-18",
+    "record_id": "37:2117683",
+    "source_id": 2117683,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117683",
+    "subject": "Actualización da aplicación informática de xestión do R.D. 5",
+    "vendor_name": "ESCINET INFORMATICA SL"
+  },
+  {
+    "amount_eur": 1082.77,
+    "duration": "1 mes",
+    "organism_id": 37,
+    "publication_date": "2026-11-19",
+    "record_id": "37:2119453",
+    "source_id": 2119453,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2119453",
+    "subject": "licenza EP2-25197 Windows Svr Std 2025 64Bit Spanish 1pk DSP",
+    "vendor_name": "BALIDEA CONSULTING & PROGRAMING, S.L."
+  },
+  {
+    "amount_eur": 1518.0,
+    "duration": "1 mes",
+    "organism_id": 37,
+    "publication_date": "2026-11-24",
+    "record_id": "37:2122491",
+    "source_id": 2122491,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122491",
+    "subject": "Pago factura 6/2026 servizo de catering aperitivo para xorna",
+    "vendor_name": "ESPACIO NENÚFAR SL"
+  },
+  {
+    "amount_eur": 231.0,
+    "duration": "1 mes",
+    "organism_id": 37,
+    "publication_date": "2026-11-24",
+    "record_id": "37:2122492",
+    "source_id": 2122492,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122492",
+    "subject": "Pago factura 7/2026 Servizo de catering almorzo para xornada",
+    "vendor_name": "ESPACIO NENÚFAR SL"
   }
 ]

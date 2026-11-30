@@ -97,5 +97,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115320",
     "subject": "aluguer espazos &#34;I Congreso Internacional de Xardineria&#34; (29/10/26)",
     "vendor_name": "FUNDACION CIDADE DA CULTURA DE GALICIA"
+  },
+  {
+    "amount_eur": 1050.92,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-11-18",
+    "record_id": "225:2115969",
+    "source_id": 2115969,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115969",
+    "subject": "Gastos comunidade Edf. Eduardo Pondal (outubro 2026)",
+    "vendor_name": "COMPOSTELA BEACH SA"
+  },
+  {
+    "amount_eur": 256.88,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-11-20",
+    "record_id": "225:2120919",
+    "source_id": 2120919,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120919",
+    "subject": "Subm. electricidade Edf. Eduardo Pondal 30 3o outubro 2026",
+    "vendor_name": "IBERDROLA CLIENTES SA"
+  },
+  {
+    "amount_eur": 144.01,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-11-25",
+    "record_id": "225:2122948",
+    "source_id": 2122948,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122948",
+    "subject": "subm. electricidade edf. Ed. Pondal 30, 4p (outubro 2026)",
+    "vendor_name": "IBERDROLA CLIENTES SA"
+  },
+  {
+    "amount_eur": 12100.0,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-11-25",
+    "record_id": "225:2123325",
+    "source_id": 2123325,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123325",
+    "subject": "Xestión Programa Vilas en Flor 2026",
+    "vendor_name": "FUNDACION JUANA DE VEGA"
   }
 ]

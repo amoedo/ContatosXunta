@@ -86,5 +86,16 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2103674",
     "subject": "Difusión desperdicio alimentario - EPI Prensa Fra 0002002",
     "vendor_name": "EPI PRENSA SLU"
+  },
+  {
+    "amount_eur": 199.0,
+    "duration": "1 mes",
+    "organism_id": 33,
+    "publication_date": "2026-11-25",
+    "record_id": "33:2123205",
+    "source_id": 2123205,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123205",
+    "subject": "Adquisición radiador Cenor",
+    "vendor_name": "JEMAGA SANTIAGO SLU"
   }
 ]

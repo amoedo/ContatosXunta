@@ -75,5 +75,27 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115201",
     "subject": "Reparación módulos de supervisión Isoce48 / Isocex48.",
     "vendor_name": "SERVICIOS TECNOLOGICOS MEMTEL S.L"
+  },
+  {
+    "amount_eur": 955.9,
+    "duration": "1 mes",
+    "organism_id": 144,
+    "publication_date": "2026-11-18",
+    "record_id": "144:2117162",
+    "source_id": 2117162,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117162",
+    "subject": "Contratación do mantemento e o servizo de inspección obrigatoria  da liña de media tensión (LMT) que da subministro eléc",
+    "vendor_name": "HALLMAN ENERGIE"
+  },
+  {
+    "amount_eur": 823.65,
+    "duration": "1 mes",
+    "organism_id": 144,
+    "publication_date": "2026-11-27",
+    "record_id": "144:2124410",
+    "source_id": 2124410,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124410",
+    "subject": "Reparación do pozo de captación de auga no centro de Páramo.",
+    "vendor_name": "INSTALACIONES PEREZ RIO S L"
   }
 ]

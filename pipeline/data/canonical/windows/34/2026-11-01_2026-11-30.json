@@ -53,5 +53,115 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2107179",
     "subject": "Zona norte: Reparacións elementos de seguridade en varios portos",
     "vendor_name": "MEGAL SOLUCIONES CONSTRUCTIVAS"
+  },
+  {
+    "amount_eur": 3602.5,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-24",
+    "record_id": "34:2122394",
+    "source_id": 2122394,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122394",
+    "subject": "Mellora da instalación eléctrica de iluminación na nave de redes do porto de A Guarda",
+    "vendor_name": "ELECNOR SERVICIOS Y PROYECTOS S.A.U."
+  },
+  {
+    "amount_eur": 5445.0,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-24",
+    "record_id": "34:2122451",
+    "source_id": 2122451,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122451",
+    "subject": "Subministración de gasoil calefacción.",
+    "vendor_name": "GASOLEOS RIAL SL"
+  },
+  {
+    "amount_eur": 18014.48,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-27",
+    "record_id": "34:2124282",
+    "source_id": 2124282,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124282",
+    "subject": "SSCC: Servizo de Servizo de migración e actualización da plataforma TAO 2.0 de Portos de Galicia ao novo Centro de Proce",
+    "vendor_name": "T-SYSTEMS ITC IBERIA S.A."
+  },
+  {
+    "amount_eur": 1969.78,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-27",
+    "record_id": "34:2124324",
+    "source_id": 2124324,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124324",
+    "subject": "Coordinación en materia de seguridade e saúde na fase de execución da obra Mellora de abrigo e ampliación de atracadas n",
+    "vendor_name": "APPLUS NORCONTROL SL"
+  },
+  {
+    "amount_eur": 18128.22,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-27",
+    "record_id": "34:2124452",
+    "source_id": 2124452,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124452",
+    "subject": "Servizo urxente de contención ambiental, despezamento in situ e xestión integral de residuos da embarcación Ganjes V",
+    "vendor_name": "BROKENBOATS S.L."
+  },
+  {
+    "amount_eur": 2541.0,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-30",
+    "record_id": "34:2125104",
+    "source_id": 2125104,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125104",
+    "subject": "Reparación de emerxencia da apertura e mobilidade comportas do porto de Malpica",
+    "vendor_name": "SUBDRAMAR 2008 SL"
+  },
+  {
+    "amount_eur": 14483.7,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-30",
+    "record_id": "34:2125125",
+    "source_id": 2125125,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125125",
+    "subject": "Servicio urxente de traballos submarinos para a inspección e achique previo o seu traslado,  da embarcación Ganges V, Fi",
+    "vendor_name": "NORTHCOM DIVING SL"
+  },
+  {
+    "amount_eur": 41332.33,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-30",
+    "record_id": "34:2125187",
+    "source_id": 2125187,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125187",
+    "subject": "Sellado de xuntas das planchas de panel sandwich cuberta nave de redes de Aguiño",
+    "vendor_name": "SERGONSA SERVICIOS S.L."
+  },
+  {
+    "amount_eur": 46227.99,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-30",
+    "record_id": "34:2125188",
+    "source_id": 2125188,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125188",
+    "subject": "Reparacións na cuberta antiga lonxa de Ribeira (A Coruña).",
+    "vendor_name": "SERGONSA SERVICIOS S.L."
+  },
+  {
+    "amount_eur": 46904.44,
+    "duration": "1 mes",
+    "organism_id": 34,
+    "publication_date": "2026-11-30",
+    "record_id": "34:2125282",
+    "source_id": 2125282,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125282",
+    "subject": "Reparacións metálicas de carácter urxente nos portos de Zona Centro",
+    "vendor_name": "MONTE MERLIN SOCIEDAD LIMITADA"
   }
 ]

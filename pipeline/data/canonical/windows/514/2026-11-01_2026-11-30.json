@@ -306,5 +306,38 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2106678",
     "subject": "Roupa de traballo de radares",
     "vendor_name": "COMERCIAL FERMA ORENSANA DE PRODUCTOS INDUSTRIALES"
+  },
+  {
+    "amount_eur": 5.45,
+    "duration": "1 mes",
+    "organism_id": 514,
+    "publication_date": "2026-11-24",
+    "record_id": "514:2122317",
+    "source_id": 2122317,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122317",
+    "subject": "Aluguer Botella CO2 (apoio)",
+    "vendor_name": "LINDE GAS ESPAÑA SA"
+  },
+  {
+    "amount_eur": 92.75,
+    "duration": "1 mes",
+    "organism_id": 514,
+    "publication_date": "2026-11-24",
+    "record_id": "514:2122318",
+    "source_id": 2122318,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122318",
+    "subject": "Reposición 2 da Botella CO2 Linde",
+    "vendor_name": "LINDE GAS ESPAÑA SA"
+  },
+  {
+    "amount_eur": 12100.0,
+    "duration": "1 mes",
+    "organism_id": 514,
+    "publication_date": "2026-11-26",
+    "record_id": "514:2123941",
+    "source_id": 2123941,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123941",
+    "subject": "CONTRATO MENOR ESCINET ACTUALIZACIÓN BASE DE DATOS",
+    "vendor_name": "ESCINET INFORMATICA SL"
   }
 ]

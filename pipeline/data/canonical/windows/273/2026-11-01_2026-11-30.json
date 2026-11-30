@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "amount_eur": 62.34,
+    "duration": "1 mes",
+    "organism_id": 273,
+    "publication_date": "2026-11-18",
+    "record_id": "273:2117935",
+    "source_id": 2117935,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117935",
+    "subject": "Comida Delegación española CdR",
+    "vendor_name": "DIPUTACION GENERAL DE ARAGON"
+  }
+]

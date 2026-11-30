@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "amount_eur": 18029.0,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-18",
+    "record_id": "23:2117018",
+    "source_id": 2117018,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117018",
+    "subject": "enquisa sobre residuos",
+    "vendor_name": "INSTITUTO SONDAXE, S.L."
+  },
+  {
+    "amount_eur": 2904.0,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-18",
+    "record_id": "23:2117682",
+    "source_id": 2117682,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2117682",
+    "subject": "Material para enquisas (sobres e folios serigrafiados)",
+    "vendor_name": "PARSAN GRAFICA, SL"
+  },
+  {
+    "amount_eur": 18137.9,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-24",
+    "record_id": "23:2122556",
+    "source_id": 2122556,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122556",
+    "subject": "Adxudicación para levar a cabo a enquisa sobre &#34;autoemprego&#34;",
+    "vendor_name": "IDEARA SL"
+  },
+  {
+    "amount_eur": 835.72,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-25",
+    "record_id": "23:2123042",
+    "source_id": 2123042,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123042",
+    "subject": "Adxudicación para a compra de material de oficina (folios, c",
+    "vendor_name": "BRINCO SOLUCIONES INTEGRALES SL"
+  },
+  {
+    "amount_eur": 12770.34,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-25",
+    "record_id": "23:2123217",
+    "source_id": 2123217,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123217",
+    "subject": "Autorización e disposición do gasto para realizar obras nos despachos do IGE",
+    "vendor_name": "BUJAN SERVICIOS INTEGRALES DE CONSTRUCCION SL"
+  },
+  {
+    "amount_eur": 14490.96,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-27",
+    "record_id": "23:2124344",
+    "source_id": 2124344,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124344",
+    "subject": "enquisa sobre &#34;preferencias e hábitos culturais en Galicia&#34;",
+    "vendor_name": "ENQUISA, SL"
+  },
+  {
+    "amount_eur": 17605.5,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-11-27",
+    "record_id": "23:2124477",
+    "source_id": 2124477,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124477",
+    "subject": "enquisa sobre paisaxe e territorio",
+    "vendor_name": "IDEARA SL"
+  }
+]

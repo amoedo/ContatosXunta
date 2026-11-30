@@ -284,5 +284,104 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2114485",
     "subject": "Subministro de medios de cultivos e material funxible de laboratorio con destino á unidade de citoxenética da FPGMX.",
     "vendor_name": "FISHER SCIENTIFIC, S.L."
+  },
+  {
+    "amount_eur": 14351.83,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-18",
+    "record_id": "302:2115880",
+    "source_id": 2115880,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115880",
+    "subject": "Subministración de material plástico (puntas pipeta) para protocolos validados convenio FIDIS-FPGMX_PI22-00804",
+    "vendor_name": "METTLER TOLEDO, S.A."
+  },
+  {
+    "amount_eur": 16955.85,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-20",
+    "record_id": "302:2120831",
+    "source_id": 2120831,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120831",
+    "subject": "Subministración de reactivos de preparación e secuenciación de librerías de mostras ADN de oncohematoloxía (udade NGS/FP",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 17994.64,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-20",
+    "record_id": "302:2120833",
+    "source_id": 2120833,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120833",
+    "subject": "Subministración de reactivos de preparación e secuenciación de librerías de mostras ADN de oncohematoloxía (udade NGS/FP",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 1370.81,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-20",
+    "record_id": "302:2121281",
+    "source_id": 2121281,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121281",
+    "subject": "Subministración de reactivos para tratamento de mostras biolóxicas oncohematolóxicas (estudos moleculares FPGMX a SERGAS",
+    "vendor_name": "QIAGEN IBERIA, SL"
+  },
+  {
+    "amount_eur": 2320.48,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-20",
+    "record_id": "302:2121393",
+    "source_id": 2121393,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121393",
+    "subject": "Subministración de material funxible para procesamentos de mostras. Convenio FIDIS-FPGMX_PI22-00804",
+    "vendor_name": "FISHER SCIENTIFIC, S.L."
+  },
+  {
+    "amount_eur": 965.0,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-20",
+    "record_id": "302:2121442",
+    "source_id": 2121442,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121442",
+    "subject": "Servizos de laboratorio externo (estudo distrofia Facio-escápulo-humeral, non incluidos en carteira FPGMX) .",
+    "vendor_name": "ASOCIACION INSTITUTO BIODONOSTIA"
+  },
+  {
+    "amount_eur": 1086.58,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-23",
+    "record_id": "302:2121627",
+    "source_id": 2121627,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121627",
+    "subject": "Subministración de material funxible con destino laboratorio central da FPGMX.",
+    "vendor_name": "LIFE TECHNOLOGIES SA"
+  },
+  {
+    "amount_eur": 3059.24,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-23",
+    "record_id": "302:2121754",
+    "source_id": 2121754,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121754",
+    "subject": "Subministración de material plástico (puntas pipeta) para protocolos validados na FPGMX.",
+    "vendor_name": "VWR INTERNATIONAL EUROLAB, S.L."
+  },
+  {
+    "amount_eur": 1128.6,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-11-23",
+    "record_id": "302:2122185",
+    "source_id": 2122185,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122185",
+    "subject": "Subministración de reactivos e material funxible e común de laboratorio para a FPGMX.",
+    "vendor_name": "FISHER SCIENTIFIC, S.L."
   }
 ]

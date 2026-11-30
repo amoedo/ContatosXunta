@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "amount_eur": 2093.3,
+    "duration": "1 mes",
+    "organism_id": 67,
+    "publication_date": "2026-11-30",
+    "record_id": "67:2125009",
+    "source_id": 2125009,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125009",
+    "subject": "SERVICIO DE ELABORACIÓN DE PLACAS Y VINILOS LAMINADOS PARA LAS PLANTAS OBJETO DEL PROYECTO INTEGRAL DE DIGITALIZACIÓN D",
+    "vendor_name": "AGENCIA GRAFICA GALLEGA SLU"
+  },
+  {
+    "amount_eur": 17303.0,
+    "duration": "1 mes",
+    "organism_id": 67,
+    "publication_date": "2026-11-30",
+    "record_id": "67:2125122",
+    "source_id": 2125122,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125122",
+    "subject": "Servicio para la integracion digital de información de peso mediante soluciones software en la planta de clasificacion",
+    "vendor_name": "INOVALABS DIGITAL, S.L."
+  },
+  {
+    "amount_eur": 5324.0,
+    "duration": "1 mes",
+    "organism_id": 67,
+    "publication_date": "2026-11-30",
+    "record_id": "67:2125123",
+    "source_id": 2125123,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125123",
+    "subject": "REALIZACIÓN DE UN ESTUDIO PARA LA OPTIMIZACIÓN DIGITAL Y LA INNOVACIÓN CONTINUA DE LAS PLANTAS DE CLASIFICACIÓN DE RESI",
+    "vendor_name": "INOVALABS DIGITAL, S.L."
+  }
+]

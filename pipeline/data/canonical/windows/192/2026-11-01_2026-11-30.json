@@ -240,5 +240,159 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115441",
     "subject": "DC/S20261009A XUNTA - LOMG Calibración TERMOMETROS",
     "vendor_name": "XUNTA DE GALICIA"
+  },
+  {
+    "amount_eur": 277.56,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2120832",
+    "source_id": 2120832,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120832",
+    "subject": "DC/CM20260616A COMPRA CALIBRE DIGITAL - PROQUINORTE SA FRA SEF Nº2026 723",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 767.62,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2120947",
+    "source_id": 2120947,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120947",
+    "subject": "DC/B20261109B VWR Acetonitrilo para HPLC LC-MS",
+    "vendor_name": "VWR INTERNATIONAL EUROLAB, S.L."
+  },
+  {
+    "amount_eur": 2279.64,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2120979",
+    "source_id": 2120979,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2120979",
+    "subject": "DC/CH20261113A - CELTA INGENIEROS - Material laboratorio",
+    "vendor_name": "CELTA INGENIEROS SL"
+  },
+  {
+    "amount_eur": 363.57,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2121213",
+    "source_id": 2121213,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121213",
+    "subject": "DC/M20261103A COMPRA MATERIAL DE FERRETERIA - CASTROMAN SL FRA SEF Nº2026 730",
+    "vendor_name": "CASTROMAN I, S.L"
+  },
+  {
+    "amount_eur": 4114.0,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2121366",
+    "source_id": 2121366,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121366",
+    "subject": "AG/B20261117A - REVISIÓN Y MANTENIMIENTO PREVENTIVO ANUAL GX",
+    "vendor_name": "SAT LAB GX, S.L."
+  },
+  {
+    "amount_eur": 304.85,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2121392",
+    "source_id": 2121392,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121392",
+    "subject": "AG/M20260710A-COMPRA REACTIVOS LABORATORIO MICROB-FISHER SCIENTIFIC SL FRA SEF Nº2026 724",
+    "vendor_name": "FISHER SCIENTIFIC, S.L."
+  },
+  {
+    "amount_eur": 35.09,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-20",
+    "record_id": "192:2121397",
+    "source_id": 2121397,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121397",
+    "subject": "DC/I20261112A ARSYS FRA SEF Nº 2026 725 Renovacion SSL plancamgal.gal",
+    "vendor_name": "ARSYS INTERNET SL"
+  },
+  {
+    "amount_eur": 440.33,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-23",
+    "record_id": "192:2122015",
+    "source_id": 2122015,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122015",
+    "subject": "DC/X20261102A PAZ DISMAC Material oficina FRA SEF Nº2026 732",
+    "vendor_name": "PAZ   DISMAC SL"
+  },
+  {
+    "amount_eur": 223.4,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2124688",
+    "source_id": 2124688,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124688",
+    "subject": "DC/A20261126A - FARMACIA M. MAR DURAN - FOTOPROTECTORES Y CR",
+    "vendor_name": "MARIA DEL MAR DURAN GARCIA"
+  },
+  {
+    "amount_eur": 103.46,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2124768",
+    "source_id": 2124768,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124768",
+    "subject": "DC/B20261106A - GAMACISA - MATERIAL DE LABORATORIO",
+    "vendor_name": "GALLEGA DE MATERIAL CIENTIFICO S A"
+  },
+  {
+    "amount_eur": 120.11,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2124839",
+    "source_id": 2124839,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124839",
+    "subject": "DC/M20261120A - PROQUINORTE - MATERIAL DE LABORATORIO",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 30.98,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2124939",
+    "source_id": 2124939,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124939",
+    "subject": "DC/M20261124A - VWR SL - CULTIVOS LABORATORIO",
+    "vendor_name": "VWR INTERNATIONAL EUROLAB, S.L."
+  },
+  {
+    "amount_eur": 731.81,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2124985",
+    "source_id": 2124985,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124985",
+    "subject": "DC/M20261014A - CELTA INGENIEROS SL - PLACAS PCR",
+    "vendor_name": "CELTA INGENIEROS SL"
+  },
+  {
+    "amount_eur": 324.73,
+    "duration": "1 mes",
+    "organism_id": 192,
+    "publication_date": "2026-11-30",
+    "record_id": "192:2125313",
+    "source_id": 2125313,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125313",
+    "subject": "DC/M20261125A - CECT MENGOVIRUS - COLECCION ESPAÑOLA DE CULT",
+    "vendor_name": "UNIVERSITAT DE VALENCIA (ESTUDI GRAL.DE"
   }
 ]

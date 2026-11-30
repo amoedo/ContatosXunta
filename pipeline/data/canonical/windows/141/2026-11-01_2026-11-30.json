@@ -97,5 +97,38 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2107434",
     "subject": "Material promocional",
     "vendor_name": "DBD COMUNICACION SL"
+  },
+  {
+    "amount_eur": 740.52,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-11-19",
+    "record_id": "141:2118417",
+    "source_id": 2118417,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2118417",
+    "subject": "Servizo calibración equipo",
+    "vendor_name": "ROHDE & SCHWARZ ESPAÑA, S.A."
+  },
+  {
+    "amount_eur": 5626.5,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-11-19",
+    "record_id": "141:2119245",
+    "source_id": 2119245,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2119245",
+    "subject": "Actualizacón creativiades",
+    "vendor_name": "RECADOS CARMEN S.L."
+  },
+  {
+    "amount_eur": 10890.0,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-11-23",
+    "record_id": "141:2122240",
+    "source_id": 2122240,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122240",
+    "subject": "Publicidade",
+    "vendor_name": "ASOC DE MEDIOS EN GALEGO"
   }
 ]

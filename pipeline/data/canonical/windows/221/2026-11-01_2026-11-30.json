@@ -20,5 +20,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2107234",
     "subject": "Termo eléctrico para Servizo Provincial AXI Pontevedra",
     "vendor_name": "CASTROMAN SL"
+  },
+  {
+    "amount_eur": 6500.0,
+    "duration": "1 mes",
+    "organism_id": 221,
+    "publication_date": "2026-11-18",
+    "record_id": "221:2115971",
+    "source_id": 2115971,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2115971",
+    "subject": "Cobertura actos relacionados coa Axencia Galega de Infraestruturas",
+    "vendor_name": "AGN AXENCIA GALEGA DE NOTICIAS SA"
+  },
+  {
+    "amount_eur": 235.13,
+    "duration": "1 mes",
+    "organism_id": 221,
+    "publication_date": "2026-11-24",
+    "record_id": "221:2122618",
+    "source_id": 2122618,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122618",
+    "subject": "Nº pedido: 74062948 - Nº albarán: 74062948",
+    "vendor_name": "RICOH ESPAÑA SLU"
+  },
+  {
+    "amount_eur": 141.76,
+    "duration": "1 mes",
+    "organism_id": 221,
+    "publication_date": "2026-11-24",
+    "record_id": "221:2122619",
+    "source_id": 2122619,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122619",
+    "subject": "Nº pedido: 74083547 - Nº albarán: 74083547",
+    "vendor_name": "RICOH ESPAÑA SLU"
+  },
+  {
+    "amount_eur": 471.9,
+    "duration": "1 mes",
+    "organism_id": 221,
+    "publication_date": "2026-11-26",
+    "record_id": "221:2123748",
+    "source_id": 2123748,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123748",
+    "subject": "Acto de presentación da licitación das obras de mellora da AC-542 en Betanzos",
+    "vendor_name": "SOLUCION ACTIVA DE SERVICIOS 21, SL"
   }
 ]

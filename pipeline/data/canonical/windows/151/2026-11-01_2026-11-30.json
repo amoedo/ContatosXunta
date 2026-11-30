@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "amount_eur": 3499.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-19",
+    "record_id": "151:2119024",
+    "source_id": 2119024,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2119024",
+    "subject": "contratación centralizada gasóleo 14101026-13062027",
+    "vendor_name": "REPSOL SOLUCIONES ENERGÉTICAS SA"
+  },
+  {
+    "amount_eur": 415.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-23",
+    "record_id": "151:2121771",
+    "source_id": 2121771,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121771",
+    "subject": "desprazamento e alexamento ponente xornada vigo 30.10.2026",
+    "vendor_name": "VIAJES GALITUR SL"
+  },
+  {
+    "amount_eur": 500.2,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-23",
+    "record_id": "151:2121980",
+    "source_id": 2121980,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2121980",
+    "subject": "xuntanza xornada de vigo 30.10.2026",
+    "vendor_name": "A LAREIRA DO OLIO S.L."
+  },
+  {
+    "amount_eur": 890.56,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-23",
+    "record_id": "151:2122066",
+    "source_id": 2122066,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122066",
+    "subject": "desprazamento relator xornada de vigo 30.10.2026",
+    "vendor_name": "ALMA MATER SL"
+  },
+  {
+    "amount_eur": 423.5,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-27",
+    "record_id": "151:2124241",
+    "source_id": 2124241,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124241",
+    "subject": "salas mediación AGA 10.11.2026",
+    "vendor_name": "COIA HOTEL TUR SA"
+  },
+  {
+    "amount_eur": 576.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-11-27",
+    "record_id": "151:2124549",
+    "source_id": 2124549,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124549",
+    "subject": "xubilación funcionario do CGRL 18.11.2026",
+    "vendor_name": "MONTECUADRADO SLU &#34;EN CONSTITUCION&#34;"
+  }
+]

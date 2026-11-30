@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "amount_eur": 54.56,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-24",
+    "record_id": "77:2122574",
+    "source_id": 2122574,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2122574",
+    "subject": "COMPRA BOTELLONES AGUA APLU SC",
+    "vendor_name": "CERLIS VENDING SLU"
+  },
+  {
+    "amount_eur": 59.56,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-26",
+    "record_id": "77:2123987",
+    "source_id": 2123987,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123987",
+    "subject": "Factura 845442552 outubro 2026",
+    "vendor_name": "RICOH ESPAÑA SLU"
+  },
+  {
+    "amount_eur": 45.01,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-26",
+    "record_id": "77:2123988",
+    "source_id": 2123988,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123988",
+    "subject": "Factura 845442550 outubro 2026",
+    "vendor_name": "RICOH ESPAÑA SLU"
+  },
+  {
+    "amount_eur": 87.27,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-30",
+    "record_id": "77:2124696",
+    "source_id": 2124696,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124696",
+    "subject": "ANOTACION PREVENTIA .- EXPEDIENTE DE REPOSICION NÚMERO LU-02",
+    "vendor_name": "ALBERTO NUÑEZ DOVAL"
+  },
+  {
+    "amount_eur": 552.45,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-30",
+    "record_id": "77:2124699",
+    "source_id": 2124699,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124699",
+    "subject": "NOTA SIMPLE REXISTRO DA PROPIEDADE DE TUI",
+    "vendor_name": "ANA ISABEL RODRIGUEZ PARADA"
+  },
+  {
+    "amount_eur": 265.38,
+    "duration": "1 mes",
+    "organism_id": 77,
+    "publication_date": "2026-11-30",
+    "record_id": "77:2124707",
+    "source_id": 2124707,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2124707",
+    "subject": "CERTIFICACION EXPEDIENTE DE REPOSICION DA LEGALIDADE URBNIST",
+    "vendor_name": "MARIA LORENA VARELA CANDAMIO"
+  }
+]

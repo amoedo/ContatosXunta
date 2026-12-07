@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "date_boundaries": "inclusive",
+  "date_end": "2026-12-31",
+  "date_start": "2026-12-01",
+  "generated_at": "2026-12-07T09:04:39Z",
+  "organism_id": 37,
+  "record_count": 1,
+  "records_sha256": "4cd4b1258251cd45fe59121c71e0959ad0ef6f8edab99e9af947c6ff4d40abb1",
+  "schema_version": 1
+}

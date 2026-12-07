@@ -1681,5 +1681,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125126",
     "subject": "Adquisición mesas oficina para despachos da Consellería. ED",
     "vendor_name": "EL SECRETARIO SL"
+  },
+  {
+    "amount_eur": 196.9,
+    "duration": "1 mes",
+    "organism_id": 511,
+    "publication_date": "2026-11-30",
+    "record_id": "511:2125184",
+    "source_id": 2125184,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125184",
+    "subject": "AUTORIZACIÓN E DISPOSICIÓN FACTURA GASTOS MENORES 226.99. 07",
+    "vendor_name": "CATERING A CANTINA, SL."
+  },
+  {
+    "amount_eur": 2403.19,
+    "duration": "1 mes",
+    "organism_id": 511,
+    "publication_date": "2026-11-30",
+    "record_id": "511:2125202",
+    "source_id": 2125202,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125202",
+    "subject": "IES CAMPO DE SAN ALBERTO, NOIA. Formación de novas ramplas na zona do ximnasio e do pavillón",
+    "vendor_name": "CONSTRUCCIONES JOSE CES S.L."
+  },
+  {
+    "amount_eur": 683.95,
+    "duration": "1 mes",
+    "organism_id": 511,
+    "publication_date": "2026-11-30",
+    "record_id": "511:2125203",
+    "source_id": 2125203,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125203",
+    "subject": "IES CAMPO DE SAN ALBERTO, NOIA. Reparación de cúpulas de cuberta",
+    "vendor_name": "CONSTRUCCIONES JOSE CES S.L."
+  },
+  {
+    "amount_eur": 1489.33,
+    "duration": "1 mes",
+    "organism_id": 511,
+    "publication_date": "2026-11-30",
+    "record_id": "511:2125309",
+    "source_id": 2125309,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125309",
+    "subject": "IES MARÍA CASARES, OLEIROS. Adecuación de pararraios",
+    "vendor_name": "THOR S.C."
   }
 ]

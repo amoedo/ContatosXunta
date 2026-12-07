@@ -339,5 +339,27 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2123941",
     "subject": "CONTRATO MENOR ESCINET ACTUALIZACIÓN BASE DE DATOS",
     "vendor_name": "ESCINET INFORMATICA SL"
+  },
+  {
+    "amount_eur": 105.63,
+    "duration": "1 mes",
+    "organism_id": 514,
+    "publication_date": "2026-11-30",
+    "record_id": "514:2125224",
+    "source_id": 2125224,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125224",
+    "subject": "Lectura  copias departamento territorial Lugo mes de outubro",
+    "vendor_name": "RICOH ESPAÑA SLU"
+  },
+  {
+    "amount_eur": 718.86,
+    "duration": "1 mes",
+    "organism_id": 514,
+    "publication_date": "2026-11-30",
+    "record_id": "514:2125265",
+    "source_id": 2125265,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125265",
+    "subject": "prensa web",
+    "vendor_name": "KIOSKOYMAS SOCIEDAD GESTORA DE LA PLATAFORMA T.SL"
   }
 ]

@@ -1,0 +1,46 @@
+[
+  {
+    "amount_eur": 2480.5,
+    "duration": "1 mes",
+    "organism_id": 515,
+    "publication_date": "2026-12-01",
+    "record_id": "515:2127141",
+    "source_id": 2127141,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2127141",
+    "subject": "Medicións en continuo de radon no Centro de Conservación AXI",
+    "vendor_name": "ADARGA RADIOLOGICA SL (EN CONSTITUCION)"
+  },
+  {
+    "amount_eur": 82.18,
+    "duration": "1 mes",
+    "organism_id": 515,
+    "publication_date": "2026-12-02",
+    "record_id": "515:2133357",
+    "source_id": 2133357,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2133357",
+    "subject": "FACT. 4707853 SANTIAGO (01/11/2026 ao 30/11/2026) EQUIPOS POU AUGA - CULLIGAN WATER SPAIN SL.",
+    "vendor_name": "CULLIGAN WATER SPAIN SL"
+  },
+  {
+    "amount_eur": 2935.0,
+    "duration": "1 mes",
+    "organism_id": 515,
+    "publication_date": "2026-12-04",
+    "record_id": "515:2138938",
+    "source_id": 2138938,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138938",
+    "subject": "terminal mobil",
+    "vendor_name": "AREA INFORMATICA GALEGA"
+  },
+  {
+    "amount_eur": 352.45,
+    "duration": "1 mes",
+    "organism_id": 515,
+    "publication_date": "2026-12-04",
+    "record_id": "515:2139083",
+    "source_id": 2139083,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139083",
+    "subject": "FACTURA [identificador fiscal omitido] RELATIVA A TRASLADOS EN BRUXELAS VIAXE CONSELLEIRA E XEFE GABINETE 3-4 NOVEMBRO",
+    "vendor_name": "TMS LIMOUSINE"
+  }
+]

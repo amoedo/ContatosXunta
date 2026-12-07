@@ -1,0 +1,57 @@
+[
+  {
+    "amount_eur": 770.0,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-01",
+    "record_id": "216:2125372",
+    "source_id": 2125372,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125372",
+    "subject": "AUG-2026-0099. GA26066.XORNADA NA EGAP PARA PRESENTACION PLA",
+    "vendor_name": "ALEXANDRA RESTREPO NARVAEZ"
+  },
+  {
+    "amount_eur": 8068.04,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-03",
+    "record_id": "216:2137701",
+    "source_id": 2137701,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137701",
+    "subject": "AC23001.FRA.OUT/26.LICITACION CONTR.CENTRALIZADO CORREOS,TEL",
+    "vendor_name": "SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS, S.A."
+  },
+  {
+    "amount_eur": 164.35,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-03",
+    "record_id": "216:2137771",
+    "source_id": 2137771,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137771",
+    "subject": "GA.26067.FRA:2601023-MONTAXE PANEIS PARA PRESENTAC.DO PLAN D",
+    "vendor_name": "AGENCIA GRAFICA GALLEGA SLU"
+  },
+  {
+    "amount_eur": 3654.01,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-04",
+    "record_id": "216:2138719",
+    "source_id": 2138719,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138719",
+    "subject": "AUG-2026-0097. GA26064. ADQUISICION DE MATERIAL DE OFICINA,",
+    "vendor_name": "BRINCO SOLUCIONES INTEGRALES SL"
+  },
+  {
+    "amount_eur": 2851.2,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-07",
+    "record_id": "216:2139580",
+    "source_id": 2139580,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139580",
+    "subject": "AUG-2027-0009. GA27001. SERVIZO REPARTO AUGA MINERAL",
+    "vendor_name": "CULLIGAN WATER SPAIN SL"
+  }
+]

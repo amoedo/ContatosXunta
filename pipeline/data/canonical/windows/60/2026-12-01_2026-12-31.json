@@ -1,0 +1,68 @@
+[
+  {
+    "amount_eur": 3282.8,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2137117",
+    "source_id": 2137117,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137117",
+    "subject": "Curso de comunicación TETRA  para persoal do SPIF",
+    "vendor_name": "PIO ANTONIO DE LA PEÑA QUINTAS"
+  },
+  {
+    "amount_eur": 2420.0,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2137218",
+    "source_id": 2137218,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137218",
+    "subject": "Traballo con camión pluma para transporte, carga e descarga material para encofrar no tanque de auga de Muiños",
+    "vendor_name": "JOSE ANTONIO GARCIA GAYOL"
+  },
+  {
+    "amount_eur": 18141.53,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2137824",
+    "source_id": 2137824,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137824",
+    "subject": "Formación en materia de comunicación para persoal de SDCIF",
+    "vendor_name": "RICARSAT, S.L."
+  },
+  {
+    "amount_eur": 3586.44,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2137890",
+    "source_id": 2137890,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137890",
+    "subject": "Subministración de formigón para a Aldea de Infesta - Monterrei",
+    "vendor_name": "VERIN DE HORMIGONES,S.L."
+  },
+  {
+    "amount_eur": 12758.72,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2137916",
+    "source_id": 2137916,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137916",
+    "subject": "Instalación de toma de captación de auga",
+    "vendor_name": "DRAGADOS OSMAR, S.L."
+  },
+  {
+    "amount_eur": 1792.01,
+    "duration": "1 mes",
+    "organism_id": 60,
+    "publication_date": "2026-12-03",
+    "record_id": "60:2138074",
+    "source_id": 2138074,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138074",
+    "subject": "Compra de formigón para construción de infraestruturas forestais en Lousame e Rianxo",
+    "vendor_name": "HORBAN HORMIGONES S.L."
+  }
+]

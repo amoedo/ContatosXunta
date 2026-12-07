@@ -1,0 +1,90 @@
+[
+  {
+    "amount_eur": 1484.55,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-03",
+    "record_id": "305:2137591",
+    "source_id": 2137591,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137591",
+    "subject": "EXPTE. OFIB/23-0068 (Alquiler centrifuga)",
+    "vendor_name": "IBERICA DE MANTENIMIENTO SA"
+  },
+  {
+    "amount_eur": 1081.32,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-03",
+    "record_id": "305:2137758",
+    "source_id": 2137758,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137758",
+    "subject": "ALQUILER MÓDULO CASETA DE PONTEVEDRA",
+    "vendor_name": "GRAVERAS DEL BARCES SL"
+  },
+  {
+    "amount_eur": 523.6,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-04",
+    "record_id": "305:2138289",
+    "source_id": 2138289,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138289",
+    "subject": "Servicios de taxi en A Coruña",
+    "vendor_name": "JUAN CARLOS MARTINEZ ORTEGA"
+  },
+  {
+    "amount_eur": 1828.43,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-04",
+    "record_id": "305:2138521",
+    "source_id": 2138521,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138521",
+    "subject": "CALIBRACIÓN PIPETA",
+    "vendor_name": "IBERICA DE MANTENIMIENTO SA"
+  },
+  {
+    "amount_eur": 1418.85,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-04",
+    "record_id": "305:2138522",
+    "source_id": 2138522,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138522",
+    "subject": "Materiales y repuestos por mantenimiento de equipos",
+    "vendor_name": "IBERICA DE MANTENIMIENTO SA"
+  },
+  {
+    "amount_eur": 416.0,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-04",
+    "record_id": "305:2138746",
+    "source_id": 2138746,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138746",
+    "subject": "REFRIGERIO DONANTES (Manzanas)",
+    "vendor_name": "FRUTAS NIEVES ON LINE SL"
+  },
+  {
+    "amount_eur": 169.15,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-04",
+    "record_id": "305:2139073",
+    "source_id": 2139073,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139073",
+    "subject": "Servicios taxi mes octubre",
+    "vendor_name": "ASOC DE RADIO TAXI DE FERROL"
+  },
+  {
+    "amount_eur": 843.48,
+    "duration": "1 mes",
+    "organism_id": 305,
+    "publication_date": "2026-12-07",
+    "record_id": "305:2140028",
+    "source_id": 2140028,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140028",
+    "subject": "AB-ADOS-25-009 SUMINISTRO SUCESIVO BEBIDAS PARA DONANTES DE",
+    "vendor_name": "COCA-COLA EUROPEAN PARTNERS IBERIA SL"
+  }
+]

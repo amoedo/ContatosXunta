@@ -1,0 +1,79 @@
+[
+  {
+    "amount_eur": 1500.0,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-01",
+    "record_id": "64:2125384",
+    "source_id": 2125384,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125384",
+    "subject": "Serv. asistencia dirección reposición Hamlet 2027 - CDG.2027.6_ANT",
+    "vendor_name": "SARA REY SEOANE"
+  },
+  {
+    "amount_eur": 3605.8,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-01",
+    "record_id": "64:2128420",
+    "source_id": 2128420,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2128420",
+    "subject": "Serv produción lonas publicitarias",
+    "vendor_name": "AXEITOS, ROTULACIÓN E IMPRESIÓN, S.L"
+  },
+  {
+    "amount_eur": 363.0,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-02",
+    "record_id": "64:2135493",
+    "source_id": 2135493,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2135493",
+    "subject": "Subministración dunha película para a Filmoteca de Galicia",
+    "vendor_name": "ELASTICA DISTRIBUCION AUDIOVISUAL SL"
+  },
+  {
+    "amount_eur": 17787.0,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-03",
+    "record_id": "64:2138078",
+    "source_id": 2138078,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138078",
+    "subject": "Servizo de realización dun estudo da industria do videoxogo de Galicia",
+    "vendor_name": "A1M GAMESPORTS SLU"
+  },
+  {
+    "amount_eur": 485.25,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-03",
+    "record_id": "64:2138273",
+    "source_id": 2138273,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138273",
+    "subject": "SUBM. CALZADO PARA VESTIARIO DE 'ISTO TAMÉN É SARGADELOS&#180;- CDG.2026.315",
+    "vendor_name": "SASERADE, S.C."
+  },
+  {
+    "amount_eur": 1815.0,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-07",
+    "record_id": "64:2139161",
+    "source_id": 2139161,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139161",
+    "subject": "Servizo de produción do Foro Luso-Galego. Creatividade e Coprodución Audiovisual - AUD.2026.317",
+    "vendor_name": "BARBARA LIAÑO GOMEZ"
+  },
+  {
+    "amount_eur": 1754.5,
+    "duration": "1 mes",
+    "organism_id": 64,
+    "publication_date": "2026-12-07",
+    "record_id": "64:2139177",
+    "source_id": 2139177,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139177",
+    "subject": "Serv.deseño creac.5 elementos de cabeza vestiario Isto tamén é Sargadelos CDG.2026.316",
+    "vendor_name": "FELIX ALFONSO PEREZ OLIVEIRA"
+  }
+]

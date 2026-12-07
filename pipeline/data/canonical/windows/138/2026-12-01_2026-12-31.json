@@ -1,0 +1,35 @@
+[
+  {
+    "amount_eur": 3855.46,
+    "duration": "1 mes",
+    "organism_id": 138,
+    "publication_date": "2026-12-01",
+    "record_id": "138:2125369",
+    "source_id": 2125369,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125369",
+    "subject": "Contrato menor de servizos de deseño, decoración e montaxe ambiental para o evento anual de Galicia Calidade",
+    "vendor_name": "BEATRIZ BARRIL ROMERO"
+  },
+  {
+    "amount_eur": 17080.6,
+    "duration": "1 mes",
+    "organism_id": 138,
+    "publication_date": "2026-12-02",
+    "record_id": "138:2133869",
+    "source_id": 2133869,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2133869",
+    "subject": "Contrato Menor de Servizos Audiovisuais e Infraestrutura Eventual",
+    "vendor_name": "CEGA CONGRESOS AUDIOVISUALES VIAJES SL"
+  },
+  {
+    "amount_eur": 5722.2,
+    "duration": "1 mes",
+    "organism_id": 138,
+    "publication_date": "2026-12-02",
+    "record_id": "138:2134159",
+    "source_id": 2134159,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2134159",
+    "subject": "Contrato Menor de Servizos de Catering para o Evento de presentación do informe de traballo e económico de Galicia Calid",
+    "vendor_name": "AGAPE LICEO S.L."
+  }
+]

@@ -2077,5 +2077,38 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125120",
     "subject": "PR26-335; FRA INV2026-1753; KOALA INTERNACIONAL HOSTELERIA SL; MERCHANDISING: SACACORCHOS GRABADOS (1000 UNIDADES)",
     "vendor_name": "KOALA INTERNACIONAL HOSTELERIA, S.L."
+  },
+  {
+    "amount_eur": 17980.0,
+    "duration": "1 mes",
+    "organism_id": 66,
+    "publication_date": "2026-11-30",
+    "record_id": "66:2125281",
+    "source_id": 2125281,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125281",
+    "subject": "PR26-328; FRA F260111; NARANJALIMON BRANDING 360 SL; MERCHANDISING; I ENCONTRO ARTESANÍA ALIMENTARIA",
+    "vendor_name": "NARANJALIMON BRANDING 360, SL"
+  },
+  {
+    "amount_eur": 2964.5,
+    "duration": "1 mes",
+    "organism_id": 66,
+    "publication_date": "2026-11-30",
+    "record_id": "66:2125293",
+    "source_id": 2125293,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125293",
+    "subject": "PR26-294; FRA F260014; ASOC COCIÑEIROS LUGO; SHOWCOOKING NA II XUNTANZA NA PUNTA DA CARRETEIRA",
+    "vendor_name": "ASOC COCIÑEIROS LUGO"
+  },
+  {
+    "amount_eur": 18089.5,
+    "duration": "1 mes",
+    "organism_id": 66,
+    "publication_date": "2026-11-30",
+    "record_id": "66:2125294",
+    "source_id": 2125294,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125294",
+    "subject": "PR26-296; FRA 26/22; ADISLUGO; DEGUSTACIÓNS DE PRODUCTOS CON DENOMINACIÓN DE ORIXE",
+    "vendor_name": "ASOC DE DISTRIBUIDORES DE HOSTALARIA E ALIMENTACIO"
   }
 ]

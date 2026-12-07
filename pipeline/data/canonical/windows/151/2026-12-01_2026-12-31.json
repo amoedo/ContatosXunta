@@ -1,0 +1,35 @@
+[
+  {
+    "amount_eur": 985.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-12-01",
+    "record_id": "151:2129087",
+    "source_id": 2129087,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2129087",
+    "subject": "XXII EGRL - Salones",
+    "vendor_name": "MADRID AIRPORT HOTELS SL"
+  },
+  {
+    "amount_eur": 3730.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-12-01",
+    "record_id": "151:2129088",
+    "source_id": 2129088,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2129088",
+    "subject": "XXII EGRL - Alojamientos",
+    "vendor_name": "MADRID AIRPORT HOTELS SL"
+  },
+  {
+    "amount_eur": 8952.0,
+    "duration": "1 mes",
+    "organism_id": 151,
+    "publication_date": "2026-12-01",
+    "record_id": "151:2129089",
+    "source_id": 2129089,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2129089",
+    "subject": "XXII EGRL - Restauración",
+    "vendor_name": "MADRID AIRPORT HOTELS SL"
+  }
+]

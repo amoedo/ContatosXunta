@@ -1,0 +1,24 @@
+[
+  {
+    "amount_eur": 760.0,
+    "duration": "1 mes",
+    "organism_id": 55,
+    "publication_date": "2026-12-07",
+    "record_id": "55:2139144",
+    "source_id": 2139144,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139144",
+    "subject": "Curso de formación interna &#34;FC26234_Gestión do tempo dirixid",
+    "vendor_name": "MARIA FONTAL LOPEZ"
+  },
+  {
+    "amount_eur": 625.05,
+    "duration": "1 mes",
+    "organism_id": 55,
+    "publication_date": "2026-12-07",
+    "record_id": "55:2139906",
+    "source_id": 2139906,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139906",
+    "subject": "seguros de 5 vehiculos do ISSGA",
+    "vendor_name": "RAMOS FRAGA S.L."
+  }
+]

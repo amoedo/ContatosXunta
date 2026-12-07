@@ -1,0 +1,24 @@
+[
+  {
+    "amount_eur": 164.06,
+    "duration": "1 mes",
+    "organism_id": 245,
+    "publication_date": "2026-12-03",
+    "record_id": "245:2137846",
+    "source_id": 2137846,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137846",
+    "subject": "Material  oficina diverso ATRIGA LUGO OUTUBRO",
+    "vendor_name": "PRELO S L"
+  },
+  {
+    "amount_eur": 1080.81,
+    "duration": "1 mes",
+    "organism_id": 245,
+    "publication_date": "2026-12-03",
+    "record_id": "245:2138277",
+    "source_id": 2138277,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138277",
+    "subject": "Recogida y depósito vehículo",
+    "vendor_name": "ILUSTRE COLEGIO PROCURADORES"
+  }
+]

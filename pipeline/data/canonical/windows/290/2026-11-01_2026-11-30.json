@@ -625,5 +625,27 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125033",
     "subject": "Servizo de gravación e imaxe Xornada EPOC 2026",
     "vendor_name": "TALLER DE TECNICAS CREATIVAS SL"
+  },
+  {
+    "amount_eur": 1919.86,
+    "duration": "1 mes",
+    "organism_id": 290,
+    "publication_date": "2026-11-30",
+    "record_id": "290:2125306",
+    "source_id": 2125306,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125306",
+    "subject": "PORTATIL HP",
+    "vendor_name": "OFFICE2GALICIA SC"
+  },
+  {
+    "amount_eur": 4547.91,
+    "duration": "1 mes",
+    "organism_id": 290,
+    "publication_date": "2026-11-30",
+    "record_id": "290:2125307",
+    "source_id": 2125307,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2125307",
+    "subject": "Servicios de suministro de Toner para impresoras",
+    "vendor_name": "OFFICE2GALICIA SC"
   }
 ]

@@ -1,0 +1,57 @@
+[
+  {
+    "amount_eur": 2464.77,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-03",
+    "record_id": "302:2137773",
+    "source_id": 2137773,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137773",
+    "subject": "Subministración de reactivos de purificación con destino á unidade molecular da FPGMX.",
+    "vendor_name": "R COSTOYA SL"
+  },
+  {
+    "amount_eur": 1379.24,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-03",
+    "record_id": "302:2138002",
+    "source_id": 2138002,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138002",
+    "subject": "Subministración de reactivos para o tratamento de mostras oncohematolóxicas derivadas á FPGMX polo SERGAS.",
+    "vendor_name": "QIAGEN IBERIA, SL"
+  },
+  {
+    "amount_eur": 17391.94,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-07",
+    "record_id": "302:2139434",
+    "source_id": 2139434,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139434",
+    "subject": "Subministro dos reactivos de preparación e secuenciación de librerías de mostras ADN de oncohematoloxía (udade NGS/FPGMX",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 808.72,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-07",
+    "record_id": "302:2139589",
+    "source_id": 2139589,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139589",
+    "subject": "Subministración de material plástico (puntas pipeta) e pipetas manuais para laboratorio central da FPGMX.",
+    "vendor_name": "VWR INTERNATIONAL EUROLAB, S.L."
+  },
+  {
+    "amount_eur": 2674.1,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-07",
+    "record_id": "302:2139869",
+    "source_id": 2139869,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139869",
+    "subject": "Subministro de reactivos para o laboratorio de extracción de DNA da FPGMX.",
+    "vendor_name": "PROMEGA BIOTECH IBERICA, SL"
+  }
+]

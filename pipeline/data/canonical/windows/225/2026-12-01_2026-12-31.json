@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "amount_eur": 1178.29,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-12-10",
+    "record_id": "225:2140408",
+    "source_id": 2140408,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140408",
+    "subject": "Servizo limpeza oficinas Eduardo Pondal en novembro 2026",
+    "vendor_name": "SAMAIN SERVIZOS A COMUNIDADE SA"
+  },
+  {
+    "amount_eur": 7332.6,
+    "duration": "1 mes",
+    "organism_id": 225,
+    "publication_date": "2026-12-11",
+    "record_id": "225:2141759",
+    "source_id": 2141759,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141759",
+    "subject": "montaxe soporte panel divulgativo en Caión (A Laracha)",
+    "vendor_name": "EDICIONES BOLANDA SL"
+  }
+]

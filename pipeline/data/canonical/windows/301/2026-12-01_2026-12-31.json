@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "amount_eur": 3864.47,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140163",
+    "source_id": 2140163,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140163",
+    "subject": "Mantemento das enfriadoras pertencentes aos aceleradores lineais da marca Varian  marca Varian",
+    "vendor_name": "VEOLIA SERVICIOS NORTE SAU"
+  },
+  {
+    "amount_eur": 7571.02,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140183",
+    "source_id": 2140183,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140183",
+    "subject": "Servizo de hixienizado da uniformidade do persoal do Centro de Produción de Radiofármacos e do Centro  de Terapias Avanz",
+    "vendor_name": "ILUNION LAVANDERIAS SAU"
+  },
+  {
+    "amount_eur": 18077.4,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140223",
+    "source_id": 2140223,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140223",
+    "subject": "Servizo de asesoramento cos servizos técnicos de contratación de Galaria",
+    "vendor_name": "PROYESTEGAL, S L"
+  },
+  {
+    "amount_eur": 8288.5,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140233",
+    "source_id": 2140233,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140233",
+    "subject": "Subministro dun equipo videonasofaringoscopio para o Servizo de Oncoloxía Radioterápica",
+    "vendor_name": "SUMINISTROS MEDICOS MEP SL"
+  },
+  {
+    "amount_eur": 9734.93,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140253",
+    "source_id": 2140253,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140253",
+    "subject": "O obxecto do contrato a de levar a cabo, por parte do contratista, a prestación do servizo de  transporte programado de",
+    "vendor_name": "ROUTVIGO SL"
+  },
+  {
+    "amount_eur": 18012.06,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140266",
+    "source_id": 2140266,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140266",
+    "subject": "Desenvolvemento creativo e producción de materiais campaña Observatorio de Saúde e Clima de Galicia",
+    "vendor_name": "APORTA COMUNICACION AMBIENTAL, S.L.U."
+  },
+  {
+    "amount_eur": 12355.2,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140268",
+    "source_id": 2140268,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140268",
+    "subject": "Organización da Xornada Científica sobre Terapias Avanzadas.( TERAV+Galicia)",
+    "vendor_name": "BETA CONGRESOS"
+  },
+  {
+    "amount_eur": 5603.3,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140278",
+    "source_id": 2140278,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140278",
+    "subject": "Servizo de cualificación do sistema HVAC e dos equipos térmicos no Centro de Fabricación de Terapias Avanzadas de Galici",
+    "vendor_name": "QUALITY PHARMACEUTICAL CONSULTING SL"
+  },
+  {
+    "amount_eur": 3521.1,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-08",
+    "record_id": "301:2140297",
+    "source_id": 2140297,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140297",
+    "subject": "Mantemento do equipo Endosafe® nexgen-PTS nº de serie 20191124, pertencente o Ciclotrón, e o equipo con nº de serie 230",
+    "vendor_name": "CHARLES RIVER MICROBIAL SOLUTIONS INTERNATIONAL LI"
+  },
+  {
+    "amount_eur": 4507.25,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-10",
+    "record_id": "301:2140518",
+    "source_id": 2140518,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140518",
+    "subject": "Mantenimiento do sistema de almaenaxe e xestión de residuos líquidos radioactivos do Servizo de Terapia Metabólica .",
+    "vendor_name": "TECNIBUSA PROTECCION RADIOLOGICA, SL"
+  },
+  {
+    "amount_eur": 6397.66,
+    "duration": "1 mes",
+    "organism_id": 301,
+    "publication_date": "2026-12-10",
+    "record_id": "301:2140774",
+    "source_id": 2140774,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140774",
+    "subject": "Srevizo de mantemento dos conectores de Tubos Estériles marca Terumo",
+    "vendor_name": "TERUMO BCT ESPAÑA SLU"
+  }
+]

@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "amount_eur": 424.25,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-08",
+    "record_id": "15:2140167",
+    "source_id": 2140167,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140167",
+    "subject": "Ampliación alumeado nas dependencias da Subdirección de Comp",
+    "vendor_name": "OHL SERVICIOS INGESAN SA"
+  },
+  {
+    "amount_eur": 17496.6,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-08",
+    "record_id": "15:2140250",
+    "source_id": 2140250,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140250",
+    "subject": "ADQUISICIÓN MATERIAL PROMOCIONAL",
+    "vendor_name": "UNA GRUPO IDEAS FACTORY S.L."
+  },
+  {
+    "amount_eur": 201.38,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-08",
+    "record_id": "15:2140273",
+    "source_id": 2140273,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140273",
+    "subject": "FACTURA MULTIMETRO DIXITAL PARA LAB. CONSUMO DE GALICIA",
+    "vendor_name": "GLOBAL COMPONENTS ELECTRONIC S.L"
+  },
+  {
+    "amount_eur": 105.0,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-10",
+    "record_id": "15:2140336",
+    "source_id": 2140336,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140336",
+    "subject": "FACTURA SERVIZO RESTAURACIÓN PARA ASISTENTES A REUNIÓN A FOR",
+    "vendor_name": "ANDRE CABANAS NEIRA"
+  },
+  {
+    "amount_eur": 58.56,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-10",
+    "record_id": "15:2140379",
+    "source_id": 2140379,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140379",
+    "subject": "PRESTACION SERVICIOS NOVEMBRO",
+    "vendor_name": "TRANSPORTES AUTO RADIO SA"
+  },
+  {
+    "amount_eur": 4628.25,
+    "duration": "1 mes",
+    "organism_id": 15,
+    "publication_date": "2026-12-10",
+    "record_id": "15:2140525",
+    "source_id": 2140525,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140525",
+    "subject": "ADQUISICIÓN CALENDARIOS DE SOBREMESA PARA O IGCC",
+    "vendor_name": "GRAFICAS GARABAL SL"
+  }
+]

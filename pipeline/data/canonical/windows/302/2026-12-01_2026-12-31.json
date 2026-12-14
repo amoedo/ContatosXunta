@@ -53,5 +53,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139869",
     "subject": "Subministro de reactivos para o laboratorio de extracción de DNA da FPGMX.",
     "vendor_name": "PROMEGA BIOTECH IBERICA, SL"
+  },
+  {
+    "amount_eur": 17352.85,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-11",
+    "record_id": "302:2141350",
+    "source_id": 2141350,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141350",
+    "subject": "Subministro dos reactivos de preparación e secuenciación de librerías de mostras ADN de oncohematoloxía (udade NGS/FPGMX",
+    "vendor_name": "PROQUINORTE SA"
+  },
+  {
+    "amount_eur": 10000.0,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-11",
+    "record_id": "302:2141786",
+    "source_id": 2141786,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141786",
+    "subject": "Subministro de funxible para protocolos validados na FPGMX dentro do proxecto Plan Galego de Saúde Mental 2026-2030",
+    "vendor_name": "AMAVI LABSOLUTIONS SL"
+  },
+  {
+    "amount_eur": 10000.0,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-11",
+    "record_id": "302:2142251",
+    "source_id": 2142251,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142251",
+    "subject": "Subministro de kits ClinMass para protocolos validados na FPGMX dentro do proxecto Plan Galego de Saúde Mental 2026-2030",
+    "vendor_name": "CIENYTECH SOLUCIONES"
+  },
+  {
+    "amount_eur": 358.3,
+    "duration": "1 mes",
+    "organism_id": 302,
+    "publication_date": "2026-12-11",
+    "record_id": "302:2142510",
+    "source_id": 2142510,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142510",
+    "subject": "Servizos de laboratorio externo para a realización de estudo e portadores Hemofilia A (fóra de carteira FPGMX).",
+    "vendor_name": "HOSPITAL DE SANTA CREU I SANT PAU"
   }
 ]

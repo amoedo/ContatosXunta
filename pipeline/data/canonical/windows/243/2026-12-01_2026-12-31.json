@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "amount_eur": 1306.8,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2140925",
+    "source_id": 2140925,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140925",
+    "subject": "TRABALLOS DE REPOGRAFIA PARA WEB E FOLLETO",
+    "vendor_name": "ALENA RAPETSKAYA RAPETSKI"
+  },
+  {
+    "amount_eur": 836.0,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141900",
+    "source_id": 2141900,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141900",
+    "subject": "TRASLADO AULAS TECNOPOLE",
+    "vendor_name": "AUTOS GONZALEZ SL"
+  },
+  {
+    "amount_eur": 2046.9,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141916",
+    "source_id": 2141916,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141916",
+    "subject": "AGASALLOS GAÑADORES SECUNDARIA GALICIENCIA 2027",
+    "vendor_name": "HITA TORRES TRIDENTE 2007 SL"
+  },
+  {
+    "amount_eur": 3891.36,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141917",
+    "source_id": 2141917,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141917",
+    "subject": "RENOVACION CARTEIS DE TECNÓPOLE",
+    "vendor_name": "ENYIRIS DESIGN THINLING LAB SL"
+  },
+  {
+    "amount_eur": 5853.5,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141957",
+    "source_id": 2141957,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141957",
+    "subject": "APARCABICIS",
+    "vendor_name": "ELETRIC Y CONTRAT EDISON GALICIA S L"
+  },
+  {
+    "amount_eur": 1064.8,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141960",
+    "source_id": 2141960,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141960",
+    "subject": "MOBILIARIO AULAS TECNOPOLE",
+    "vendor_name": "CEO ABERTO SL"
+  },
+  {
+    "amount_eur": 1053.91,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2141961",
+    "source_id": 2141961,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141961",
+    "subject": "MATERIALES AULAS TECNOPOLE",
+    "vendor_name": "CEO ABERTO SL"
+  },
+  {
+    "amount_eur": 8846.31,
+    "duration": "1 mes",
+    "organism_id": 243,
+    "publication_date": "2026-12-11",
+    "record_id": "243:2142079",
+    "source_id": 2142079,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142079",
+    "subject": "MOBILIARIO PARA ZONAS XARDIN",
+    "vendor_name": "PARQUES Y JARDINES FABREGAS, SL"
+  }
+]

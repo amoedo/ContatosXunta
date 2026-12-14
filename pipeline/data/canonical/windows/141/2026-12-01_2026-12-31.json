@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "amount_eur": 12771.55,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-10",
+    "record_id": "141:2140713",
+    "source_id": 2140713,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140713",
+    "subject": "Actualización creatividades",
+    "vendor_name": "BULULU CREATIVOS S.L."
+  },
+  {
+    "amount_eur": 871.2,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-10",
+    "record_id": "141:2140838",
+    "source_id": 2140838,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140838",
+    "subject": "Informe creatividade Campaña Residuos coles (CB16)",
+    "vendor_name": "UNIVERSIDAD DE VIGO"
+  },
+  {
+    "amount_eur": 871.2,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-10",
+    "record_id": "141:2140839",
+    "source_id": 2140839,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140839",
+    "subject": "Informe creatividade Campaña Transporte público (CB17)",
+    "vendor_name": "UNIVERSIDAD DE VIGO"
+  },
+  {
+    "amount_eur": 871.2,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-10",
+    "record_id": "141:2140840",
+    "source_id": 2140840,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140840",
+    "subject": "Informe creatividade Campaña produtos galegos(CB18)",
+    "vendor_name": "UNIVERSIDAD DE VIGO"
+  },
+  {
+    "amount_eur": 5619.36,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-11",
+    "record_id": "141:2142071",
+    "source_id": 2142071,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142071",
+    "subject": "Servizo reparación vehículo",
+    "vendor_name": "AUTOMOCION BASTON S.L."
+  },
+  {
+    "amount_eur": 3630.0,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-11",
+    "record_id": "141:2142507",
+    "source_id": 2142507,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142507",
+    "subject": "Publicidade",
+    "vendor_name": "ASOC CULTURAL E PEDAGOXICA PONTE NAS ONDAS"
+  },
+  {
+    "amount_eur": 18137.9,
+    "duration": "1 mes",
+    "organism_id": 141,
+    "publication_date": "2026-12-14",
+    "record_id": "141:2142727",
+    "source_id": 2142727,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142727",
+    "subject": "Publicidade",
+    "vendor_name": "EXIT LAPERA, S.L."
+  }
+]

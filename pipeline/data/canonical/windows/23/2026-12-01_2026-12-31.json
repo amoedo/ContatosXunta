@@ -42,5 +42,38 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137055",
     "subject": "Autorización e disposición do gasto para adquisición de mobles para os despachos do IGE",
     "vendor_name": "FH SOLUCIONES EN MIBILIARIO SC &#34; EN CONSTITUCI"
+  },
+  {
+    "amount_eur": 5794.48,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-12-10",
+    "record_id": "23:2140407",
+    "source_id": 2140407,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140407",
+    "subject": "reparación dos teitos na primeira planta do IGE",
+    "vendor_name": "OHL SERVICIOS INGESAN SA"
+  },
+  {
+    "amount_eur": 4380.2,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-12-10",
+    "record_id": "23:2140712",
+    "source_id": 2140712,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140712",
+    "subject": "reparación dos teitos na terceira planta do IGE",
+    "vendor_name": "BUJAN SERVICIOS INTEGRALES DE CONSTRUCCION SL"
+  },
+  {
+    "amount_eur": 2923.36,
+    "duration": "1 mes",
+    "organism_id": 23,
+    "publication_date": "2026-12-10",
+    "record_id": "23:2140779",
+    "source_id": 2140779,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140779",
+    "subject": "Renovación da cartelaría do IGE",
+    "vendor_name": "DBD COMUNICACION SL"
   }
 ]

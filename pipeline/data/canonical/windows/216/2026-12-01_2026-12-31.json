@@ -53,5 +53,71 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139580",
     "subject": "AUG-2027-0009. GA27001. SERVIZO REPARTO AUGA MINERAL",
     "vendor_name": "CULLIGAN WATER SPAIN SL"
+  },
+  {
+    "amount_eur": 240.0,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-11",
+    "record_id": "216:2141120",
+    "source_id": 2141120,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141120",
+    "subject": "1 HABITACIÓN MODERNE HOTEL URBAN & UNIQUE GIJÓN. 28/30-09-20",
+    "vendor_name": "VIAJES SANT YAGO SA"
+  },
+  {
+    "amount_eur": 413.42,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-11",
+    "record_id": "216:2141121",
+    "source_id": 2141121,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141121",
+    "subject": "BILLETE AVION OVIEDO-MADRID+BILLETE AVION MADRID-CORUÑA-30/0",
+    "vendor_name": "VIAJES SANT YAGO SA"
+  },
+  {
+    "amount_eur": 155.0,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-11",
+    "record_id": "216:2141122",
+    "source_id": 2141122,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141122",
+    "subject": "1 HABITACION HOTEL BOUTIQUE URBAN MADRID GENOVA.22/24-09-202",
+    "vendor_name": "VIAJES SANT YAGO SA"
+  },
+  {
+    "amount_eur": 729.61,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-11",
+    "record_id": "216:2141123",
+    "source_id": 2141123,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141123",
+    "subject": "BILLETE AVION SANTIAGO-MADRID. 22/24-09-2026 E BILLETE TREN",
+    "vendor_name": "VIAJES SANT YAGO SA"
+  },
+  {
+    "amount_eur": 2541.42,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-11",
+    "record_id": "216:2141614",
+    "source_id": 2141614,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2141614",
+    "subject": "AUG-2026-0106-M26037-SV ACTUALIZACION DO PROX DA OBRA NOVA C",
+    "vendor_name": "INGENIERIA DEL NOROESTE SL"
+  },
+  {
+    "amount_eur": 46948.0,
+    "duration": "1 mes",
+    "organism_id": 216,
+    "publication_date": "2026-12-14",
+    "record_id": "216:2142695",
+    "source_id": 2142695,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142695",
+    "subject": "AUG-2026-0100. M26035. OBRA REFORZO DA ENVOLVENTE EXTERIOR D",
+    "vendor_name": "GESECO AGUAS SA"
   }
 ]

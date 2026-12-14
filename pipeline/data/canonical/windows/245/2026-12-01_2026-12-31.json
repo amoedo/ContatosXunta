@@ -20,5 +20,16 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138277",
     "subject": "Recogida y depósito vehículo",
     "vendor_name": "ILUSTRE COLEGIO PROCURADORES"
+  },
+  {
+    "amount_eur": 27.01,
+    "duration": "1 mes",
+    "organism_id": 245,
+    "publication_date": "2026-12-08",
+    "record_id": "245:2140261",
+    "source_id": 2140261,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140261",
+    "subject": "Consumo copias ID: SL084538NE, ID: SL086299NE, ID: SL089315N",
+    "vendor_name": "SOLITIUM SL"
   }
 ]

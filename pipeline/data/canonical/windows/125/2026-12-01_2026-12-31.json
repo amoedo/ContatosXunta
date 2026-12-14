@@ -185,5 +185,104 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2139774",
     "subject": "Material vario Noviembre",
     "vendor_name": "FERRETERIA VALIÑO SL"
+  },
+  {
+    "amount_eur": 363.04,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140328",
+    "source_id": 2140328,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140328",
+    "subject": "Material para mantenimiento Noviembre",
+    "vendor_name": "CRISTINA PEREZ FERNANDEZ"
+  },
+  {
+    "amount_eur": 139.76,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140346",
+    "source_id": 2140346,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140346",
+    "subject": "Material vario ferreteria Noviembre",
+    "vendor_name": "ALBERTO TABOADA BLANCO"
+  },
+  {
+    "amount_eur": 186.44,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140487",
+    "source_id": 2140487,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140487",
+    "subject": "Gasoleo Maquinaria Noviembre",
+    "vendor_name": "SOLRED, S.A."
+  },
+  {
+    "amount_eur": 175.04,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140631",
+    "source_id": 2140631,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140631",
+    "subject": "Material reparaciones Central Agropecuaria",
+    "vendor_name": "HIERROS FERGO SL"
+  },
+  {
+    "amount_eur": 31.06,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140637",
+    "source_id": 2140637,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140637",
+    "subject": "Materia reparación maquinaria",
+    "vendor_name": "RODANOR LALIN, SL"
+  },
+  {
+    "amount_eur": 120.7,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140638",
+    "source_id": 2140638,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140638",
+    "subject": "Piezas aspiradora P5",
+    "vendor_name": "GSI DOTACION INDUSTRIAL SL"
+  },
+  {
+    "amount_eur": 671.4,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140641",
+    "source_id": 2140641,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140641",
+    "subject": "Material fontaneria reparación recinto",
+    "vendor_name": "SUMINISTRO INTEGRAL DEL AGUA,S.L."
+  },
+  {
+    "amount_eur": 98.24,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140643",
+    "source_id": 2140643,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140643",
+    "subject": "Material mantenimiento maquinaria",
+    "vendor_name": "RECAMBIOS CAMPAZA, SOCIEDAD LIMITADA"
+  },
+  {
+    "amount_eur": 24.07,
+    "duration": "1 mes",
+    "organism_id": 125,
+    "publication_date": "2026-12-10",
+    "record_id": "125:2140676",
+    "source_id": 2140676,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140676",
+    "subject": "Material electrico mantenimiento",
+    "vendor_name": "GRUPO ELECTRO STOCKS SLU"
   }
 ]

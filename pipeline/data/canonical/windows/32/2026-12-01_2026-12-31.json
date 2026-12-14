@@ -86,5 +86,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2137768",
     "subject": "CM27-03 BOEL Servizo mantemento anual sistema detección ince",
     "vendor_name": "BOEL SEGURIDAD SL"
+  },
+  {
+    "amount_eur": 915.92,
+    "duration": "1 mes",
+    "organism_id": 32,
+    "publication_date": "2026-12-14",
+    "record_id": "32:2142668",
+    "source_id": 2142668,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142668",
+    "subject": "CM26-108 Subm. material informatico complementario",
+    "vendor_name": "EL CORTE INGLES SA"
+  },
+  {
+    "amount_eur": 1987.0,
+    "duration": "1 mes",
+    "organism_id": 32,
+    "publication_date": "2026-12-14",
+    "record_id": "32:2142669",
+    "source_id": 2142669,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142669",
+    "subject": "CM26-110 Subministración de teléfono móbil e de reloxo intelixente",
+    "vendor_name": "EL CORTE INGLES SA"
+  },
+  {
+    "amount_eur": 340.75,
+    "duration": "1 mes",
+    "organism_id": 32,
+    "publication_date": "2026-12-14",
+    "record_id": "32:2142693",
+    "source_id": 2142693,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142693",
+    "subject": "CM26-103 Organizacion de viaxe con motivo da Xornada informativa sobre o sistema nacional de datos Agroalimentarios SNDA",
+    "vendor_name": "BIVES TOUR, SA"
+  },
+  {
+    "amount_eur": 2636.2,
+    "duration": "1 mes",
+    "organism_id": 32,
+    "publication_date": "2026-12-14",
+    "record_id": "32:2142773",
+    "source_id": 2142773,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142773",
+    "subject": "CM26-109 Suministracion material de oficina MOUSE",
+    "vendor_name": "MOUSE DISTRIBUCION SANTIAGO, S.L."
   }
 ]

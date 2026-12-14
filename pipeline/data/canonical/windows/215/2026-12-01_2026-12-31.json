@@ -9,5 +9,49 @@
     "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2138380",
     "subject": "Modulos seguridade tarxeta MoBT",
     "vendor_name": "CALMELL, S.A."
+  },
+  {
+    "amount_eur": 5486.97,
+    "duration": "1 mes",
+    "organism_id": 215,
+    "publication_date": "2026-12-10",
+    "record_id": "215:2140574",
+    "source_id": 2140574,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140574",
+    "subject": "(ADSC)-2026-CM-127 Maquinas dispensadoras tickets cafeteria",
+    "vendor_name": "TECNOLOGIAS PLEXUS, S.L."
+  },
+  {
+    "amount_eur": 8470.0,
+    "duration": "1 mes",
+    "organism_id": 215,
+    "publication_date": "2026-12-10",
+    "record_id": "215:2140786",
+    "source_id": 2140786,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2140786",
+    "subject": "Ticketing museos Screenconect",
+    "vendor_name": "SICOMORO SERVICIOS INTEGRALES SL"
+  },
+  {
+    "amount_eur": 2156.38,
+    "duration": "1 mes",
+    "organism_id": 215,
+    "publication_date": "2026-12-11",
+    "record_id": "215:2142112",
+    "source_id": 2142112,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142112",
+    "subject": "Subscripción software edición planos Microstation",
+    "vendor_name": "ASESORIA INFORMATICA DE SISTEMAS CAD SL"
+  },
+  {
+    "amount_eur": 17659.95,
+    "duration": "1 mes",
+    "organism_id": 215,
+    "publication_date": "2026-12-14",
+    "record_id": "215:2142771",
+    "source_id": 2142771,
+    "source_url": "https://www.contratosdegalicia.gal/licitacion?N=2142771",
+    "subject": "(STMA)-2026-CM-401 Servizo aplicación Reganuz",
+    "vendor_name": "BALIDEA CONSULTING & PROGRAMING, S.L."
   }
 ]

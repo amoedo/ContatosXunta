@@ -3,9 +3,9 @@
   "date_boundaries": "inclusive",
   "date_end": "2026-12-31",
   "date_start": "2026-12-01",
-  "generated_at": "2026-12-07T09:14:28Z",
+  "generated_at": "2026-12-14T05:36:41Z",
   "organism_id": 181,
-  "record_count": 120,
-  "records_sha256": "24d14f914867ea0ed9c7e4096785f2b5f029b528ed7a14991caa5137bdba9dac",
+  "record_count": 214,
+  "records_sha256": "fb7d7183ae28d0837940a0dbb529e1bf5d162a0e0648f70e194d6d8abf4837c9",
   "schema_version": 1
 }
